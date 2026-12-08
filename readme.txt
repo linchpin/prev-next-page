@@ -3,7 +3,7 @@ Contributors: aware, linchpin_agency
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CH9GUS7UQ6SUN
 Tags: pages, next, previous, prev, presentations, traverse, loop, linchpin, utilities, pagination, simple, shortcode
 Requires at least: 3.0
-Tested up to: 3.4.1
+Tested up to: 7.2
 Stable tag: trunk
 
 Create sibling page links. Similar to next_post_link() & previous_post_link() but for pages. Great for utilizing Wordpress for Presentations or iterating through pages based on the "Menu Order"
